@@ -1,0 +1,2 @@
+# divyajyotisha
+nepali mordern software
